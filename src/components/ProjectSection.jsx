@@ -58,7 +58,7 @@ const projects = [
     id: 4,
     title: "Out of Office",
     description:
-      "A VR game developed in Unity where you're a scientist that accidentally shrinks themselves and must solve 4 puzzles to return to normal. Oh, and it's an early weekend Thursday at 4:59 PM, so you'll die before anyone comes back on Monday if you don't get back to normal size.",
+      "A VR game developed in Unity where you're a scientist that accidentally shrinks themselves and must solve 4 puzzles to return to normal.",
     image: "/projects/project4.png",
     tags: ["Unity", "C#", "Game Development", "VR", "XR"],
     projectPage: "/OutOfOffice",
