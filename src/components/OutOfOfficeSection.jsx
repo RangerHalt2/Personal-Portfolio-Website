@@ -53,12 +53,12 @@ export const OutOfOfficeSection = () => {
                         </div>
                         <div className="flex justify-center gap-10 mt-6">
                             <a
-                                href="https://github.com/RangerHalt2/ThermoFlux"
+                                href="https://github.com/RangerHalt2/OutOfOffice/"
                                 target="_blank"
                             >
                                 <Github size={50} className="text-primary" />
                             </a>
-                            <a href="https://rangerhalt.itch.io/thermoflux" target="_blank">
+                            <a href="https://rangerhalt.itch.io/out-of-office" target="_blank">
                                 <ExternalLinkIcon size={50} className="text-primary" />
                             </a>
                         </div>
@@ -81,15 +81,7 @@ export const OutOfOfficeSection = () => {
                     <h3 className="font-semibold text-3xl">
                         View My <span className="text-primary">Work</span>
                     </h3>
-                    <iframe
-                        className="w-full max-w-4xl aspect-video mt-6"
-                        src="https://www.youtube.com/embed/H1JZkxPpQTI?si=GxgC-diEyMTgoORi"
-                        title="Out Of Office - Playtest & Tutorial"
-                        frameBorder="0"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerPolicy="strict-origin-when-cross-origin"
-                        allowFullScreen
-                    ></iframe>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/Q5XIx5znU8U?si=SF-cQnDbMicJtqoe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
             </div>
         </section>

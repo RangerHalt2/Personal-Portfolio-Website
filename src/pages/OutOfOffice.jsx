@@ -7,7 +7,7 @@ export const OutOfOffice = () => {
     return (
         <div className="min-h-screen bg-background text-foreground overflox-x-hidden">
             <ThemeToggle />
-            <Header page={"OutOfOffice"} />
+            <Header page={"OutOfOffice VR Project"} />
             {/*OutOfOffice Title and Main Stay Header With Image */}
             <OutOfOfficeSection />
             <Footer />
