@@ -20,7 +20,7 @@ export const HeroSection = () => {
 
           {/* General Description Paragraph Here */}
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            I'm a <span className="font-semibold text-[#a197f0]">software engineer</span> and <span className="font-semibold text-[#a197f0]">game developer</span> who builds and ships real products, from a Unity game on Steam with 2,000+ players to a full-stack platform syncing inventory across Amazon, eBay and Shopify.
+            I'm a <span className="font-semibold text-primary in-[.dark]:text-[#a197f0]">software engineer</span> and <span className="font-semibold text-primary in-[.dark]:text-[#a197f0]">game developer</span> who builds and ships real products, from a Unity game on Steam with 2,000+ players to a full-stack platform syncing inventory across Amazon, eBay and Shopify.
           </p>
 
           <div className="pt-4 text-center opacity-0 animate-fade-in-delay-4">
@@ -31,9 +31,9 @@ export const HeroSection = () => {
         </div>
 
         <img
-          src="/assets/hero-photo.jpg"
-          alt="Logan Baysinger standing next to a framed poster for Anything but a Gun"
-          className="w-full max-w-lg mx-auto rounded-lg border-1 border-primary opacity-0 animate-fade-in-delay-4"
+          src="/assets/hero-photo.webp"
+          alt="Headshot of Logan Baysinger"
+          className="w-full max-w-60 lg:max-w-md mx-auto [clip-path:circle(49.2%)] opacity-0 animate-fade-in-delay-4"
         />
       </div>
 

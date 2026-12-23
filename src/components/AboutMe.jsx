@@ -13,7 +13,7 @@ export const AboutSection = () => {
               Software Engineer & Game Developer
             </h3>
             <p className="text-muted-foreground text-left">
-              I recently graduated from UCF with a <span className="font-semibold text-[#a197f0]">B.S. in Computer Science</span> and a <span className="font-semibold text-[#a197f0]">B.A. in Digital Media</span>, and I build at the point where software and games meet.<br></br><br></br>
+              I recently graduated from UCF with a <span className="font-semibold text-primary in-[.dark]:text-[#a197f0]">B.S. in Computer Science</span> and a <span className="font-semibold text-primary in-[.dark]:text-[#a197f0]">B.A. in Digital Media</span>, and I build at the point where software and games meet.<br></br><br></br>
 
               I've led teams through real releases: a Unity game on Steam that's reached 2,000+ players, and a full-stack platform that keeps a business's inventory in sync across Amazon, eBay and Shopify. I'm at my best when a project needs someone to take ownership, set direction and keep the team moving while still writing a lot of the code.
             </p>
