@@ -1,43 +1,10 @@
-import { ExternalLinkIcon, Github, X } from "lucide-react";
-import { useState } from "react";
-import { FaSteam } from "react-icons/fa";
+import { Github } from "lucide-react";
 import { FaItchIo } from "react-icons/fa";
 
 
 export const OutOfOfficeSection = () => {
-    const [showPopup, setShowPopup] = useState(false);
-    const [popUpMessage, setPopupMessage] = useState(
-        "This Organization's Repositories are private, but I can share my code on request"
-    );
-    const handleClick = (e) => {
-        const target = e.target.closest("a");
-        if (!target) return;
-
-        if (target.getAttribute("href") === "#") {
-            e.preventDefault();
-            setPopupMessage(
-                "The Demo for this project is currently unavailable, a steam page is coming soon. I can share a demo build on request, just reach out to me on LinkedIn or Discord or Email."
-            );
-            setShowPopup(true);
-        } else {
-            setShowPopup(false);
-        }
-    };
     return (
         <section id="hero">
-            {showPopup && (
-                <div className="fixed inset-0 flex items-center justify-center bg-primary/50 z-50">
-                    <div className="bg-card p-6 rounded-lg shadow-lg max-w-sm w-full relative">
-                        <button
-                            className="absolute top-2 right-2 hover:"
-                            onClick={() => setShowPopup(false)}
-                        >
-                            <X className="text-primary" />
-                        </button>
-                        <p className="">{popUpMessage}</p>
-                    </div>
-                </div>
-            )}
             <div className="relative min-h-screen flex flex-col items-center h-full">
                 <h1 className="text-primary mt-25 text-4xl md:text-5xl font-bold">
                     Out Of Office
@@ -47,7 +14,7 @@ export const OutOfOfficeSection = () => {
                         <div className="flex justify-center w-full border-primary border-1 p-6">
                             <img
                                 src="/projects/project4.png"
-                                alt="An image of this website's landing page"
+                                alt="A screenshot from Out of Office, a VR puzzle game"
                                 className="w-full h-auto object-contain"
                             />
                         </div>
@@ -59,7 +26,7 @@ export const OutOfOfficeSection = () => {
                                 <Github size={50} className="text-primary" />
                             </a>
                             <a href="https://rangerhalt.itch.io/out-of-office" target="_blank">
-                                <ExternalLinkIcon size={50} className="text-primary" />
+                                <FaItchIo size={50} className="text-primary" />
                             </a>
                         </div>
                     </div>

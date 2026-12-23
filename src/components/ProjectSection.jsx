@@ -64,7 +64,7 @@ const projects = [
     projectPage: "/OutOfOffice",
     demoUrl: "https://rangerhalt.itch.io/out-of-office",
     githubUrl: "https://github.com/RangerHalt2/OutOfOffice",
-    externals: ["Other"],
+    externals: ["Itch.io"],
     externalUrls: ["https://rangerhalt.itch.io/out-of-office"],
   },
   {

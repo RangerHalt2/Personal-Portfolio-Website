@@ -1,4 +1,5 @@
-import { ExternalLinkIcon, Github } from "lucide-react";
+import { Github } from "lucide-react";
+import { FaItchIo } from "react-icons/fa";
 
 export const ThermoFluxSection = () => {
   return (
@@ -44,7 +45,7 @@ export const ThermoFluxSection = () => {
                   <Github size={50} className="text-primary" />
                 </a>
                 <a href="https://rangerhalt.itch.io/thermoflux" target="_blank">
-                  <ExternalLinkIcon size={50} className="text-primary" />
+                  <FaItchIo size={50} className="text-primary" />
                 </a>
               </div>
               <div className="mt-6 items-left col-span-4 p-6 md:p-0">
