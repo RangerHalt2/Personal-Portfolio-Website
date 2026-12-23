@@ -6,7 +6,7 @@ const projects = [
   {
     id: 0,
     title: "Anything but a Gun",
-    description: "A roguelite first-person shooter on Steam with 2,000+ players, where you fight with everyday objects like volleyballs and rubber ducks. I co-managed the 14-person team, led its engineers and built the movement, weapon and upgrade systems.",
+    description: "A roguelite first-person shooter on Steam with 2,000+ players, where you fight with everyday objects. Winner of Best Visual Design at UCF's Digital Media showcase. I co-managed the 14-person team, led its engineers and built the movement, weapon and upgrade systems.",
     image: "/projects/project0.png",
     tags: ["Unity", "C#", "Game Development"],
     projectPage: "/ABAG",

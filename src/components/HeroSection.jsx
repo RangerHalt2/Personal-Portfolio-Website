@@ -6,8 +6,8 @@ export const HeroSection = () => {
       id="hero"
       className="relative min-h-screen flex flex-col items-center justify-center px-4"
     >
-      <div className="container max-w-4xl mx-auto text-center z-10">
-        <div className="space-y-6">
+      <div className="container max-w-6xl mx-auto text-center z-10 py-24 grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-12 items-center">
+        <div className="space-y-6 lg:text-left">
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
             <span className="opacity-0 animate-fade-in">Hi, I'm </span>
             <span className="text-primary opacity-0 animate-fade-in-delay-1">
@@ -23,12 +23,18 @@ export const HeroSection = () => {
             I'm a <span className="font-semibold text-[#a197f0]">software engineer</span> and <span className="font-semibold text-[#a197f0]">game developer</span> who builds and ships real products, from a Unity game on Steam with 2,000+ players to a full-stack platform syncing inventory across Amazon, eBay and Shopify.
           </p>
 
-          <div className="pt-4 opacity-0 animate-fade-in-delay-4">
+          <div className="pt-4 text-center opacity-0 animate-fade-in-delay-4">
             <a href="#projects" className="cosmic-button text-white">
               View My Works
             </a>
           </div>
         </div>
+
+        <img
+          src="/assets/hero-photo.jpg"
+          alt="Logan Baysinger standing next to a framed poster for Anything but a Gun"
+          className="w-full max-w-lg mx-auto rounded-lg border-1 border-primary opacity-0 animate-fade-in-delay-4"
+        />
       </div>
 
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce">

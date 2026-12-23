@@ -108,7 +108,7 @@ export const AnythingButAGunSection = () => {
               Role: <span className="text-primary">Lead Software Engineer & Co-Project Manager</span>
             </h2>
             <p className="text-muted-foreground text-left mt-3 p-6">
-              Anything but a Gun is a fast-paced roguelite first-person shooter, released on Steam with 2,000+ players. You fight back against an AI takeover of your office building using whatever is lying around, from volleyballs to rubber ducks, and pick up strange upgrades along the way. There's only one rule: you can use anything but a gun.
+              Anything but a Gun is a fast-paced roguelite first-person shooter, released on Steam with 2,000+ players. Our team won Best Visual Design at UCF's Digital Media End-of-Year Showcase. You fight back against an AI takeover of your office building using whatever is lying around, from volleyballs to rubber ducks, and pick up strange upgrades along the way. There's only one rule: you can use anything but a gun.
             </p>
             <p className="text-muted-foreground text-left mt-3 p-6">
               I built the core movement and weapon systems in Unity and C#, along with weapon upgrades, player leveling and about half of the game's weapons. I also drove key design decisions. I led the four-person engineering team and co-managed the full team of 14.
