@@ -10,12 +10,16 @@ const weapons = [
     detail:
       "Fires papers that drift like real ones caught in the wind. They do very little damage, but instantly finish any enemy at half health or below. It takes half of everything.",
     featured: true,
+    video: "/projects/project0-1-D.mp4",
+    videoLabel: "Papers drifting down a hallway as the Divorce Papers weapon is fired",
   },
   {
     name: "Unicorn Hobby Horse",
     detail:
       "Charges you horn-first through enemies instead of shooting them. It's also a movement tool, letting players leap to heights they couldn't otherwise reach.",
     featured: true,
+    video: "/projects/project0-1-H.mp4",
+    videoLabel: "A player using the Unicorn Hobby Horse to leap across a room to a higher floor",
   },
   {
     name: "Volleyball",
@@ -49,6 +53,10 @@ const weapons = [
 ];
 
 export const AnythingButAGunSection = () => {
+  // Visitors who turn off animations get a paused clip with controls instead
+  const [reducedMotion] = useState(
+    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  );
   const [showPopup, setShowPopup] = useState(false);
   const [popUpMessage, setPopupMessage] = useState(
     "This Organization's Repositories are private, but I can share my code on request"
@@ -139,6 +147,17 @@ export const AnythingButAGunSection = () => {
               Adding Upgrades to{" "}
               <span className="text-primary">Finished Weapons</span>
             </h3>
+            <div className="flex flex-col items-center w-full max-w-3xl mx-auto border-primary border-1 p-6 mt-6">
+              <img
+                src="/projects/project0-2.png"
+                alt="In-game view of the Divorce Papers weapon at level 1, with a panel describing its Friday Funday upgrade, which doubles the projectiles shot for one use of ammo"
+                className="w-full h-auto object-contain"
+              />
+              <p className="text-muted-foreground text-sm mt-4">
+                Divorce Papers with the "Friday Funday" upgrade. The game calls
+                upgrades promotions.
+              </p>
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6 text-left">
               <div className="bg-card rounded-lg p-6 shadow-xs">
                 <h4 className="font-semibold text-lg">The feature</h4>
@@ -154,15 +173,15 @@ export const AnythingButAGunSection = () => {
                 <p className="text-muted-foreground mt-2">
                   Upgrades came late in development, and the weapons hadn't been
                   built with them in mind. I also wanted each weapon to have its
-                  own set of choices, with no fixed number.
+                  own pool of possible upgrades, with no fixed number.
                 </p>
               </div>
               <div className="bg-card rounded-lg p-6 shadow-xs">
                 <h4 className="font-semibold text-lg">What I built</h4>
                 <p className="text-muted-foreground mt-2">
                   I developed a system that adds upgrades to weapons
-                  dynamically, so any weapon can be given as many or as few
-                  choices as it needs.
+                  dynamically, so any weapon's pool can be as large or small as
+                  it needs to be.
                 </p>
               </div>
             </div>
@@ -185,6 +204,19 @@ export const AnythingButAGunSection = () => {
                     weapon.featured ? "lg:col-span-3" : "lg:col-span-2"
                   }`}
                 >
+                  {weapon.video && (
+                    <video
+                      src={weapon.video}
+                      aria-label={weapon.videoLabel}
+                      className="w-full aspect-video rounded-md mb-4"
+                      autoPlay={!reducedMotion}
+                      controls={reducedMotion}
+                      loop
+                      muted
+                      playsInline
+                      preload="metadata"
+                    />
+                  )}
                   <h4 className="font-semibold text-lg">{weapon.name}</h4>
                   <p className="text-muted-foreground mt-2">{weapon.detail}</p>
                 </div>
