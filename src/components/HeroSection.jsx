@@ -20,15 +20,11 @@ export const HeroSection = () => {
 
           {/* General Description Paragraph Here */}
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            I'm an aspiring Game Developer and Software Designer trying to make
-            awesome games. I specialize in Unity and Unreal Engine handling all
-            the scripting in C# and C++. I'm also quite skilled as a Software
-            Engineer in a plethora of languages like JavaScript, Java, Python,
-            and many more!
+            I'm a <span className="font-semibold text-[#a197f0]">software engineer</span> and <span className="font-semibold text-[#a197f0]">game developer</span> who builds and ships real products, from a Unity game on Steam with 2,000+ players to a full-stack platform syncing inventory across Amazon, eBay and Shopify.
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">
-            <a href="#projects" className="cosmic-button">
+            <a href="#projects" className="cosmic-button text-white">
               View My Works
             </a>
           </div>

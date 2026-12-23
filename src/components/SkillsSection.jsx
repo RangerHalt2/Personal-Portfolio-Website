@@ -1,34 +1,50 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
+const categories = ["all", "languages", "frontend", "backend", "game development", "design", "tools"];
+
 const skills = [
-  //Front End
-  { name: "HTML/CSS", level: 65, category: "frontend" },
-  { name: "Tailwind CSS", level: 45, category: "frontend" },
+  // Languages
+  { name: "JavaScript/TypeScript", level: 90, category: "languages" },
+  { name: "C#", level: 90, category: "languages" },
+  { name: "Java", level: 85, category: "languages" },
+  { name: "Python", level: 75, category: "languages" },
+  { name: "SQL", level: 70, category: "languages" },
+  { name: "C++", level: 65, category: "languages" },
+  { name: "C", level: 60, category: "languages" },
 
-  //Backend
-  { name: "JavaScript/TypeScript", level: 100, category: "backend" },
-  { name: "C#", level: 95, category: "backend" },
-  { name: "Java", level: 80, category: "backend" },
-  { name: "Python", level: 75, category: "backend" },
-  { name: "React.js", level: 75, category: "backend" },
-  { name: "Node.js", level: 50, category: "backend" },
+  // Frontend
+  { name: "React", level: 90, category: "frontend" },
+  { name: "HTML/CSS", level: 70, category: "frontend" },
+  { name: "Tailwind CSS", level: 60, category: "frontend" },
+  { name: "Vite", level: 65, category: "frontend" },
+
+  // Backend
+  { name: "REST API Integration", level: 75, category: "backend" },
+  { name: "Systems Integration", level: 70, category: "backend" },
+  { name: "Node.js", level: 75, category: "backend" },
+  { name: "PostgreSQL (NeonDB)", level: 65, category: "backend" },
   { name: "MongoDB", level: 50, category: "backend" },
-  { name: "C++", level: 40, category: "backend" },
 
-  //Tools
-  { name: "Visual Studio Code", level: 80, category: "tools" },
-  { name: "Git/GitHub", level: 75, category: "tools" },
-
-  //Game Development
-  { name: "Scripting", level: 90, category: "game development" },
+  // Game Development
+  { name: "Gameplay Programming", level: 90, category: "game development" },
   { name: "Unity", level: 90, category: "game development" },
-  { name: "Unreal Engine", level: 75, category: "game development" },
-  { name: "UI/UX Design", level: 50, category: "game development" },
-  { name: "Level Design", level: 45, category: "game development" },
-];
+  { name: "Unreal Engine", level: 65, category: "game development" },
+  { name: "VR Development", level: 70, category: "game development" },
 
-const categories = ["all", "frontend", "backend", "tools", "game development"];
+  // Design
+  { name: "Game Design", level: 80, category: "design" },
+  { name: "Adobe Premiere Pro", level: 70, category: "design" },
+  { name: "Adobe Photoshop", level: 65, category: "design" },
+  { name: "UI/UX Design", level: 55, category: "design" },
+  { name: "Level Design", level: 50, category: "design" },
+
+  // Tools
+  { name: "Visual Studio Code", level: 85, category: "tools" },
+  { name: "Git/GitHub", level: 85, category: "tools" },
+  { name: "AI-Assisted Development (Claude)", level: 80, category: "tools" },
+  { name: "Machine Learning Basics (Python)", level: 30, category: "tools" },
+];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");
@@ -51,8 +67,8 @@ export const SkillsSection = () => {
               className={cn(
                 "px-5 py-2 rounded-full transition-colors duration-300 capitalize",
                 activeCategory === category
-                  ? "bg-primary text-primary-foreground"
-                  : "bg-secondary/70 text-foreground hover:bd-secondary"
+                  ? "bg-primary text-white"
+                  : "bg-secondary/70 text-foreground hover:bg-secondary"
               )}
             >
               {category}

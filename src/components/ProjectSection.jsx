@@ -62,10 +62,10 @@ const projects = [
     image: "/projects/project4.png",
     tags: ["Unity", "C#", "Game Development", "VR", "XR"],
     projectPage: "/OutOfOffice",
-    demoUrl: "#",
-    githubUrl: "#",
+    demoUrl: "https://rangerhalt.itch.io/out-of-office",
+    githubUrl: "https://github.com/RangerHalt2/OutOfOffice",
     externals: ["Other"],
-    externalUrls: ["#"],
+    externalUrls: ["https://rangerhalt.itch.io/out-of-office"],
   },
 ];
 
