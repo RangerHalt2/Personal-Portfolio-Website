@@ -3,47 +3,60 @@ import { cn } from "@/lib/utils";
 
 const categories = ["all", "languages", "frontend", "backend", "game development", "design", "tools"];
 
+const levels = [
+  { id: "core", title: "Core", description: "What I build with most" },
+  {
+    id: "proficient",
+    title: "Proficient",
+    description: "Used in real projects",
+  },
+  {
+    id: "familiar",
+    title: "Familiar",
+    description: "Can work with it, still building experience",
+  },
+];
+
 const skills = [
   // Languages
-  { name: "JavaScript/TypeScript", level: 90, category: "languages" },
-  { name: "C#", level: 90, category: "languages" },
-  { name: "Java", level: 85, category: "languages" },
-  { name: "Python", level: 75, category: "languages" },
-  { name: "SQL", level: 70, category: "languages" },
-  { name: "C++", level: 65, category: "languages" },
-  { name: "C", level: 60, category: "languages" },
+  { name: "JavaScript/TypeScript", level: "core", category: "languages" },
+  { name: "C#", level: "core", category: "languages" },
+  { name: "Java", level: "core", category: "languages" },
+  { name: "Python", level: "proficient", category: "languages" },
+  { name: "SQL", level: "proficient", category: "languages" },
+  { name: "C++", level: "proficient", category: "languages" },
+  { name: "C", level: "familiar", category: "languages" },
 
   // Frontend
-  { name: "React", level: 90, category: "frontend" },
-  { name: "HTML/CSS", level: 70, category: "frontend" },
-  { name: "Tailwind CSS", level: 60, category: "frontend" },
-  { name: "Vite", level: 65, category: "frontend" },
+  { name: "React", level: "core", category: "frontend" },
+  { name: "HTML/CSS", level: "proficient", category: "frontend" },
+  { name: "Tailwind CSS", level: "proficient", category: "frontend" },
+  { name: "Vite", level: "proficient", category: "frontend" },
 
   // Backend
-  { name: "REST API Integration", level: 75, category: "backend" },
-  { name: "Systems Integration", level: 70, category: "backend" },
-  { name: "Node.js", level: 75, category: "backend" },
-  { name: "PostgreSQL (NeonDB)", level: 65, category: "backend" },
-  { name: "MongoDB", level: 50, category: "backend" },
+  { name: "REST API Integration", level: "core", category: "backend" },
+  { name: "Systems Integration", level: "core", category: "backend" },
+  { name: "Node.js", level: "core", category: "backend" },
+  { name: "PostgreSQL (NeonDB)", level: "proficient", category: "backend" },
+  { name: "MongoDB", level: "familiar", category: "backend" },
 
   // Game Development
-  { name: "Gameplay Programming", level: 90, category: "game development" },
-  { name: "Unity", level: 90, category: "game development" },
-  { name: "Unreal Engine", level: 65, category: "game development" },
-  { name: "VR Development", level: 70, category: "game development" },
+  { name: "Gameplay Programming", level: "core", category: "game development" },
+  { name: "Unity", level: "core", category: "game development" },
+  { name: "Unreal Engine", level: "proficient", category: "game development" },
+  { name: "VR Development", level: "proficient", category: "game development" },
 
   // Design
-  { name: "Game Design", level: 80, category: "design" },
-  { name: "Adobe Premiere Pro", level: 70, category: "design" },
-  { name: "Adobe Photoshop", level: 65, category: "design" },
-  { name: "UI/UX Design", level: 55, category: "design" },
-  { name: "Level Design", level: 50, category: "design" },
+  { name: "Game Design", level: "core", category: "design" },
+  { name: "Adobe Premiere Pro", level: "proficient", category: "design" },
+  { name: "Adobe Photoshop", level: "proficient", category: "design" },
+  { name: "UI/UX Design", level: "familiar", category: "design" },
+  { name: "Level Design", level: "familiar", category: "design" },
 
   // Tools
-  { name: "Visual Studio Code", level: 85, category: "tools" },
-  { name: "Git/GitHub", level: 85, category: "tools" },
-  { name: "AI-Assisted Development (Claude)", level: 80, category: "tools" },
-  { name: "Machine Learning Basics (Python)", level: 30, category: "tools" },
+  { name: "Git/GitHub", level: "core", category: "tools" },
+  { name: "AI-Assisted Development (Claude)", level: "proficient", category: "tools" },
+  { name: "Machine Learning Basics (Python)", level: "familiar", category: "tools" },
 ];
 
 export const SkillsSection = () => {
@@ -76,35 +89,32 @@ export const SkillsSection = () => {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredSkills.map((skills, key) => (
-            <div
-              key={key}
-              className="bg-card p-6 rounded-lg shadow-xs card-hover"
-            >
-              <div className="text-left mb-4">
-                <h3 className="font-semibold text-lg">{skills.name}</h3>
+        <div className="space-y-6">
+          {levels.map((level) => {
+            const levelSkills = filteredSkills.filter(
+              (skill) => skill.level === level.id
+            );
+            if (levelSkills.length === 0) return null;
+
+            return (
+              <div key={level.id} className="bg-card p-6 rounded-lg shadow-xs">
+                <h3 className="font-semibold text-xl">{level.title}</h3>
+                <p className="text-sm text-muted-foreground mt-1">
+                  {level.description}
+                </p>
+                <ul className="flex flex-wrap justify-center gap-3 mt-5">
+                  {levelSkills.map((skill) => (
+                    <li
+                      key={skill.name}
+                      className="px-4 py-1.5 text-sm font-medium rounded-full bg-primary/20 text-foreground"
+                    >
+                      {skill.name}
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <div className="w-full bg-secondary/50 h-2 rounded-full overflow-hidden">
-                <div
-                  className="bg-primary h-2 rounded-full origin-left animate-[grow_1.5s_ease-out]"
-                  style={{ width: skills.level + "%" }}
-                />
-              </div>
-              <div className="grid grid-cols2">
-                <div className="text-right mt-1">
-                  <span className="text-sm text-muted-foreground">
-                    {skills.level}%
-                  </span>
-                </div>
-                <div className="absolute text-left">
-                  <span className="text-sm text-muted-foreground">
-                    {skills.category}
-                  </span>
-                </div>
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
