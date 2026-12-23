@@ -18,20 +18,13 @@ export const ThermoFluxSection = () => {
           </div>
           <div className="mt-6 md:mt-0">
             <h2 className="font-semibold text-3xl">
-              Role: Co-Lead <span className="text-primary">Programmer</span>
+              Role: <span className="text-primary">Lead Software Engineer</span>
             </h2>
             <p className="text-muted-foreground text-left mt-3 p-6">
-              Our Team developed ThermoFlux to be a 5 minute 3D platforming
-              game. I worked with the team enabling them to use GitHub,
-              supporting Tech's write scripts, and writing core functionality of
-              the game.
+              ThermoFlux is a short Unity puzzle game built around fire and ice abilities. I was lead engineer on a 5-person team at Forward Slash Studios, the name we made our school games under.
             </p>
             <p className="text-muted-foreground text-left mt-3 p-6">
-              I worked on my strengths as a Software Engineer here writing code
-              for core mechanics, physics, and UI elements in C#. I also
-              strengthened my understanding of Unity and it's core systems.
-              Finally, my understanding of Game Development strengthened much
-              further than before I worked on this project.
+              I built the core gameplay systems and the puzzle logic behind them in C#, along with physics and UI, and I designed several of the puzzles. I also got the team working in GitHub and helped teammates write their own scripts.
             </p>
             <h3 className="font-semibold text-3xl mt-6">
               View My <span className="text-primary">Work</span>

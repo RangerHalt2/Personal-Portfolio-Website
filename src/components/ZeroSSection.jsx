@@ -1,5 +1,6 @@
 import { ExternalLinkIcon, Github, X } from "lucide-react";
 import { useState } from "react";
+import { ScrollHint } from "./ScrollHint";
 
 const work = [
   {
@@ -76,6 +77,7 @@ export const ZeroSSection = () => {
           </div>
         </div>
       )}
+      <ScrollHint href="#details" side="right" />
       <div className="relative min-h-screen flex flex-col items-center h-full">
         {/* Title, Image and Role */}
         <h1 className="text-primary mt-25 px-6 text-4xl md:text-5xl font-bold">
@@ -123,8 +125,9 @@ export const ZeroSSection = () => {
             <div className="text-left">
               <p className="text-muted-foreground p-6">
                 Zero S is a live Minecraft server built on version 1.7.10 and
-                the Dragon Block C mod. At its peak during my time there, it had
-                2,000 unique players a month.
+                the Dragon Block C mod. Its modpack has 62K installs and
+                458K runs on Technic alone. At its peak during my time there, the
+                server had 2,000 unique players a month.
               </p>
               <p className="text-muted-foreground px-6 pb-6">
                 I first joined the staff as a moderator helping players, then
@@ -136,7 +139,10 @@ export const ZeroSSection = () => {
           </div>
         </div>
 
-        <div className="w-full max-w-5xl px-6 mt-16 space-y-16">
+        <div
+          id="details"
+          className="w-full max-w-5xl px-6 mt-16 space-y-16 scroll-mt-20"
+        >
           {/* My Work */}
           <div>
             <h3 className="font-semibold text-3xl">

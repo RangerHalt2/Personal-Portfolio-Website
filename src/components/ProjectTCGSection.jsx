@@ -1,5 +1,6 @@
 import { Github, X } from "lucide-react";
 import { useState } from "react";
+import { ScrollHint } from "./ScrollHint";
 
 const architecture = [
   {
@@ -51,6 +52,7 @@ export const ProjectTCGSection = () => {
           </div>
         </div>
       )}
+      <ScrollHint href="#details" side="right" />
       <div className="relative min-h-screen flex flex-col items-center h-full">
         {/* Title, Image and Role */}
         <h1 className="text-primary mt-25 text-4xl md:text-5xl font-bold">
@@ -101,7 +103,10 @@ export const ProjectTCGSection = () => {
         </div>
 
         {/* Problem, Architecture and My Work */}
-        <div className="w-full max-w-5xl px-6 mt-16 space-y-16">
+        <div
+          id="details"
+          className="w-full max-w-5xl px-6 mt-16 space-y-16 scroll-mt-20"
+        >
           <div>
             <h3 className="font-semibold text-3xl">
               The <span className="text-primary">Problem</span>
