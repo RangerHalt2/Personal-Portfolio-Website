@@ -32,7 +32,7 @@ const projects = [
     id: 2,
     title: "Dragon Block C - Zero S",
     description:
-      "An online minecraft server serving 200 unique players per day based in 1.7.10 with the Dragon Block C mod. I serve as an Administrator, Content Creator, and Developer.",
+      "A live Minecraft server that peaked at 2,000 unique players a month. I was a volunteer administrator and developer, building gameplay systems, UI, anti-cheat and story content.",
     image: "/projects/project2.png",
     tags: ["JavaScript", "Game Development"],
     projectPage: "/ZeroS",
@@ -67,6 +67,21 @@ const projects = [
     externals: ["Other"],
     externalUrls: ["https://rangerhalt.itch.io/out-of-office"],
   },
+  {
+    id: 5,
+    title: "Project TCG",
+    description:
+      "A full-stack web platform for a trading card retailer that syncs inventory across Amazon, eBay and Shopify to prevent overselling. I managed the 4-person capstone team that built it, and I now lead its engineering as a volunteer.",
+    image: "/projects/project5.png",
+    tags: ["Web Development", "React", "Node.js", "PostgreSQL"],
+    projectPage: "/ProjectTCG",
+    demoUrl: "#",
+    githubUrl: "#",
+    githubMessage:
+      "This repository is private because it runs a live business. I'm happy to walk through the architecture and my work on it.",
+    externals: [],
+    externalUrls: [],
+  },
 ];
 
 export const ProjectsSection = () => {
@@ -75,13 +90,14 @@ export const ProjectsSection = () => {
     "This Organization's Repositories are private, but I can share my code on request"
   );
 
-  const handleClick = (e) => {
+  const handleClick = (e, project) => {
     const target = e.target.closest("a");
     if (!target) return;
 
     if (target.getAttribute("href") === "#") {
       e.preventDefault();
       setPopupMessage(
+        project.githubMessage ??
         "The Organization Repository is Private, However I am at Liberty to Share My Work on a Request"
       );
       setShowPopup(true);
@@ -161,7 +177,10 @@ export const ProjectsSection = () => {
                   {project.description}
                 </p>
                 <div className="flex flex-col justify-between items-center">
-                  <div onClick={handleClick} className="flex space-x-3">
+                  <div
+                    onClick={(e) => handleClick(e, project)}
+                    className="flex space-x-3"
+                  >
                     {project.externals?.map((platform, index) => {
                       const url = project.externalUrls?.[index];
                       if (!url) return null;
@@ -199,7 +218,7 @@ export const ProjectsSection = () => {
 
         <div className="text-center gap-2 mt-12">
           <a
-            className="cosmic-button w-fit flex items-center mx-auto"
+            className="cosmic-button text-white w-fit flex items-center mx-auto"
             href="https://github.com/RangerHalt2"
             target="_blank"
           >
